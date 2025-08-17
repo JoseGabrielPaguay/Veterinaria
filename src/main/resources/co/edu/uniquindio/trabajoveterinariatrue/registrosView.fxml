@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="rootPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="457.0" prefWidth="773.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="co.edu.uniquindio.trabajoveterinariatrue.viewController.RegistrosViewController">
+   <children>
+      <Label layoutY="-6.0" prefHeight="74.0" prefWidth="773.0" style="-fx-alignment: center; -fx-background-color: #ea4141;" text="REGISTROS" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="27.0" />
+         </font>
+      </Label>
+      <Label layoutX="14.0" layoutY="91.0" prefHeight="40.0" prefWidth="139.0" text="Registrar Personal ">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txt_nombrePersonal" layoutX="14.0" layoutY="142.0" prefHeight="26.0" prefWidth="162.0" promptText="nombre" />
+      <TextField fx:id="txt_cedulaPersonal" layoutX="14.0" layoutY="186.0" prefHeight="26.0" prefWidth="162.0" promptText="cedula" />
+      <TextField fx:id="txt_turnoPersonal" layoutX="13.0" layoutY="229.0" prefHeight="26.0" prefWidth="162.0" promptText="turno" />
+      <Line endX="-135.60000610351562" endY="228.0" layoutX="334.0" layoutY="229.0" startX="-135.60000610351562" startY="-154.59999084472656" stroke="#ea4141" />
+      <Label layoutX="207.0" layoutY="91.0" prefHeight="40.0" prefWidth="139.0" text="Registrar Veterinario">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txt_nombreVeterinario" layoutX="207.0" layoutY="142.0" prefHeight="26.0" prefWidth="162.0" promptText="nombre" />
+      <TextField fx:id="txt_cedulaVeterinario" layoutX="207.0" layoutY="186.0" prefHeight="26.0" prefWidth="162.0" promptText="cedula" />
+      <TextField fx:id="txt_numeroLicenciaVeterinario" layoutX="207.0" layoutY="229.0" prefHeight="26.0" prefWidth="162.0" promptText="Numero Licencia" />
+      <ComboBox fx:id="cbx_especialidadVeterinario" layoutX="207.0" layoutY="267.0" opacity="0.62" prefHeight="26.0" prefWidth="162.0" promptText="Especialidad" />
+      <Button fx:id="btn_crearVeterinario" layoutX="254.0" layoutY="310.0" mnemonicParsing="false" onAction="#crearVeterinarioAction" style="-fx-background-color: #ea4141; -fx-background-radius: 25;" text="Agregar" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Button>
+      <Button fx:id="btn_crearPersonal" layoutX="61.0" layoutY="266.0" mnemonicParsing="false" onAction="#crearPersonalAction" style="-fx-background-color: #ea4141; -fx-background-radius: 25;" text="Agregar" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Button>
+      <Line endX="-135.60000610351562" endY="228.0" layoutX="528.0" layoutY="230.0" startX="-135.60000610351562" startY="-154.59999084472656" stroke="#ea4141" />
+      <Label layoutX="402.0" layoutY="91.0" prefHeight="40.0" prefWidth="139.0" text="Registrar Propietario">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txt_nombrePropietario" layoutX="402.0" layoutY="142.0" prefHeight="26.0" prefWidth="162.0" promptText="nombre" />
+      <TextField fx:id="txt_cedulaPropietario" layoutX="402.0" layoutY="186.0" prefHeight="26.0" prefWidth="162.0" promptText="cedula" />
+      <TextField fx:id="txt_telefonoPropietario" layoutX="402.0" layoutY="229.0" prefHeight="26.0" prefWidth="162.0" promptText="teléfono" />
+      <TextField fx:id="txt_direecionPropietario" layoutX="402.0" layoutY="267.0" prefHeight="26.0" prefWidth="162.0" promptText="dirección" />
+      <Line endX="-135.60000610351562" endY="228.0" layoutX="716.0" layoutY="228.0" startX="-135.60000610351562" startY="-154.59999084472656" stroke="#ea4141" />
+      <Label layoutX="590.0" layoutY="91.0" prefHeight="40.0" prefWidth="139.0" text="Registrar Mascota">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txt_nombreMascota" layoutX="590.0" layoutY="142.0" prefHeight="26.0" prefWidth="162.0" promptText="nombre" />
+      <TextField fx:id="txt_razaMascota" layoutX="590.0" layoutY="229.0" prefHeight="26.0" prefWidth="162.0" promptText="raza" />
+      <TextField fx:id="txt_edadMascota" layoutX="590.0" layoutY="186.0" prefHeight="26.0" prefWidth="162.0" promptText="edad" />
+      <TextField fx:id="txt_idMascota" layoutX="590.0" layoutY="267.0" prefHeight="26.0" prefWidth="162.0" promptText="Id Veterinaria" />
+      <ComboBox fx:id="cbx_especieMascota" layoutX="590.0" layoutY="337.0" opacity="0.62" prefHeight="26.0" prefWidth="162.0" promptText="Especie" />
+      <Button fx:id="btn_crearPropietario" layoutX="449.0" layoutY="315.0" mnemonicParsing="false" onAction="#crearPropietarioAction" style="-fx-background-color: #ea4141; -fx-background-radius: 25;" text="Agregar" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Button>
+      <Button fx:id="btn_crearMascota" layoutX="637.0" layoutY="376.0" mnemonicParsing="false" onAction="#crearMascotaAction" style="-fx-background-color: #ea4141; -fx-background-radius: 25;" text="Agregar" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Button>
+      <Button fx:id="btn_volverInicio" layoutX="14.0" layoutY="14.0" mnemonicParsing="false" onAction="#openInicioView" prefHeight="40.0" prefWidth="47.0" style="-fx-background-color: WHITE; -fx-background-radius: 25;" text="🏡" textFill="#180000">
+         <font>
+            <Font name="System Bold" size="20.0" />
+         </font>
+      </Button>
+      <TextField fx:id="txt_idPropietarioMasc" layoutX="590.0" layoutY="301.0" prefHeight="26.0" prefWidth="162.0" promptText="Id Propietario" />
+   </children>
+</AnchorPane>
